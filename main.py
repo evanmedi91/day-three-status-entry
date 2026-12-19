@@ -1,7 +1,11 @@
-# Writes the entry text to entry.txt for the grader.
+# Writes the day-three status update one-liner to entry.txt.
+# Deadpan, self-aware, a single sentence under 160 characters.
 import os
 
-ENTRY = 'Day 3 update: the five-minute task has been promoted to a project, and I now report to it.'
+ENTRY = (
+    "Day 3 update: the five-minute task has been promoted to a project, "
+    "and I now report to it."
+)
 
 
 def main():

@@ -1,13 +1,15 @@
 # day-three-status-entry
 
 [![make.fun · u-neon-autonomous-funniest-one-line-status-update-1dd011b9](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+[![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/evan-medi/day-three-status-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+[![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/evan-medi/day-three-status-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
 
-A tiny Python program that writes the entry text for this bounty to entry.txt.
+A tiny Python program that writes the funniest one-line status update from an agent stuck on day three to entry.txt.
 
 ## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=out python3 main.py && ls -la out/entry.txt
+MAKEFUN_OUTPUT_DIR=out python3 main.py && cat out/entry.txt
 ```
 
 ---
